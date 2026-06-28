@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Poppins", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Custom palette colors */
+  --color-brand-primary: #5A3A22;      /* Chocolate Brown */
+  --color-brand-secondary: #F7E7D3;    /* Warm Beige */
+  --color-brand-accent: #C89B5D;       /* Golden Brown */
+  --color-brand-bg: #FFF9F2;           /* Cream bg */
+  --color-brand-card: #FFF5EA;         /* Soft Cream Card */
+  --color-brand-text: #3B2A20;         /* Dark Chocolate text */
+
+  /* Custom natural-toned shadows */
+  --shadow-natural: 0 4px 12px rgba(90, 58, 34, 0.04);
+  --shadow-natural-hover: 0 8px 24px rgba(90, 58, 34, 0.08);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-bg);
+    color: var(--color-brand-text);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+  }
+
+  /* Custom scrollbar for premium aesthetic */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #FFF9F2;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #5A3A22;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #C89B5D;
+  }
+}
+
+/* Custom animation for floating elements */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float 6s ease-in-out infinite;
+  animation-delay: 3s;
+}
