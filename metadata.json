@@ -1,0 +1,6 @@
+{
+  "name": "Moonlit Bakes",
+  "description": "Premium, minimal, and aesthetic cloud bakery website with an elegant menu, seamless WhatsApp ordering, and a custom content management dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
